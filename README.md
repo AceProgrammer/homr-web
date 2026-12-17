@@ -6,7 +6,7 @@ opencv.js 5.0.0 and onnxruntime-web 1.31.1 (WebAssembly, one thread), with homr'
 
 Every step was checked against homr itself: on 19 test pages, the port gives the same notes as homr.
 
-It is the music reader in PageToKeys, which runs it on the device and sends nothing anywhere.
+It is the music reader in PageToKeys, which runs it on the device and sends nothing anywhere. See https://pagetokeys.com/ or https://pagetokeys.app/
 
 ## Credits
 
