@@ -1,0 +1,5 @@
+node_modules/
+# Packed output and homr dumps stay out of git.
+/out/
+/dump/
+*.npy
