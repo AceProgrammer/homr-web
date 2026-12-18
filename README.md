@@ -80,3 +80,9 @@ Each script says at its top what it checks and how to run it.
 PageToKeys' music reader 1.0.0 runs `homr-worker.js` with SHA-256
 `35278d8176711ee2bbe46eeaba1a07964353fcd8a5d7683a1a9d070afc94a596`, built from this source by `npm run pack` (homr-web
 0.1.0, the package-lock.json here).
+
+## Contact
+
+- Bugs: open an issue at https://github.com/AceProgrammer/homr-web/issues
+- Questions and ideas: start a discussion at https://github.com/AceProgrammer/homr-web/discussions
+- Other enquiries: leoncwilliams [at] gmail [dot] com
