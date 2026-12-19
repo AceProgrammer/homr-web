@@ -36,6 +36,9 @@ const LICENCES = {
   'homr-LICENSE.txt': 'LICENSE',
   'homr-LICENSE_EXCEPTION.md': 'LICENSE_EXCEPTION.md',
   'homr-LICENSE_WEIGHTS.md': 'LICENSE_WEIGHTS.md',
+  // LICENSE_WEIGHTS.md refers to both of these: homr's FAQ, and the full CC BY-SA 4.0 text.
+  'homr-LICENSE_FAQ.md': 'LICENSE_FAQ.md',
+  'homr-weights-LICENSE.txt': 'licences/CC-BY-SA-4.0.txt',
   'onnxruntime-web-LICENSE.txt': 'licences/onnxruntime-LICENSE.txt',
   'opencv-js-LICENSE.txt': 'node_modules/@techstark/opencv-js/LICENSE',
 };
