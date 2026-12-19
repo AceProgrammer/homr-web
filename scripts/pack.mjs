@@ -2,7 +2,7 @@
 // Part of homr-web, a TypeScript port of homr 1.0.0 (https://github.com/liebharc/homr).
 // Licensed under AGPL-3.0 with the homr app permission, see LICENSE and LICENSE_EXCEPTION.md.
 //
-// Writes <out>/<version>/manifest.json and the files cut into gzip parts of at most 8 MB, so a download that stops
+// Writes <out>/<version>/manifest.json and the files cut into gzip parts of at most 2 MB, so a download that stops
 // carries on where it stopped, and the licence texts beside them. Every file is checked against the checksum it
 // must have: homr 1.0.0's six full-size models (never the fp16 ones), onnxruntime-web 1.31.1 (one thread, wasm) and
 // opencv.js 5.0.0. The models come from homr's own install ("homr --init"): --models is the homr folder in its
@@ -15,7 +15,9 @@ import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 
 const HOMR_VERSION = '1.0.0';
-const PART = 8 * 1024 * 1024;
+const PART = 2 * 1024 * 1024;
+// Never .bin, .zip or .gz: download managers on Windows take those from the browser, and the web app waits for ever.
+const ENDING = '.part';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (name) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : undefined; };
 
@@ -93,7 +95,7 @@ for (const name of order) {
   const parts = [];
   for (let o = 0, i = 0; o < gz.length; o += PART, i++) {
     const part = gz.subarray(o, o + PART);
-    const path = `parts/${name.replace(/\.[^.]+$/, '')}-${i}.bin`;
+    const path = `parts/${name.replace(/\.[^.]+$/, '')}-${i}${ENDING}`;
     writeFileSync(join(out, path), part);
     parts.push({ path, size: part.length, sha256: sha256(part) });
   }

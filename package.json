@@ -1,6 +1,6 @@
 {
   "name": "homr-web",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "homr 1.0.0 (https://github.com/liebharc/homr) ported to TypeScript, to read printed music in a web browser",
   "license": "AGPL-3.0-only WITH homr-app-permission",
   "type": "module",

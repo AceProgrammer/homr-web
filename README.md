@@ -52,7 +52,7 @@ npm run pack -- --out <folder> [--models <the homr folder in site-packages>]
 ```
 
 Without --models, set HOMR to the homr program in its Python virtual environment (run `homr --init` there first).
-The pack writes `<folder>/1.0.0/`: manifest.json, the files cut into gzip parts of at most 8 MB, and the licences.
+The pack writes `<folder>/1.0.0/`: manifest.json, the files cut into gzip parts of at most 2 MB (.part files), and the licences.
 It refuses any file whose checksum isn't the expected one (never homr's fp16 models).
 
 `npm run typecheck` checks the source.
@@ -79,7 +79,7 @@ Each script says at its top what it checks and how to run it.
 
 PageToKeys' music reader 1.0.0 runs `homr-worker.js` with SHA-256
 `35278d8176711ee2bbe46eeaba1a07964353fcd8a5d7683a1a9d070afc94a596`, built from this source by `npm run pack` (homr-web
-0.1.0, the package-lock.json here).
+0.1.1, the package-lock.json here).
 
 ## Contact
 
